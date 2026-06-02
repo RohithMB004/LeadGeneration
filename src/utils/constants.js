@@ -1,0 +1,36 @@
+const ROLES = {
+  ADMIN: "Admin",
+  MANAGER: "Manager",
+  EMPLOYEE: "Employee",
+  RECRUITER: "Recruiter",
+};
+
+const LEAD_STATUSES = {
+  NEW: "NEW",
+  CONTACTED: "CONTACTED",
+  FOLLOW_UP: "FOLLOW_UP",
+  QUALIFIED: "QUALIFIED",
+  CONVERTED: "CONVERTED",
+  REJECTED: "REJECTED",
+};
+
+const ACTIVITY_TYPES = {
+  CREATED: "CREATED",
+  ASSIGNED: "ASSIGNED",
+  CONTACTED: "CONTACTED",
+  FOLLOW_UP: "FOLLOW_UP",
+  STATUS_CHANGED: "STATUS_CHANGED",
+  CONVERTED: "CONVERTED",
+  REJECTED: "REJECTED",
+};
+
+const SOURCE_TYPES = [
+  "Website",
+  "Social Media",
+  "Job Portal",
+  "Form",
+  "Manual",
+  "Email",
+];
+
+module.exports = { ROLES, LEAD_STATUSES, ACTIVITY_TYPES, SOURCE_TYPES };
